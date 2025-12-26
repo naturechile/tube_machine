@@ -1,0 +1,12 @@
+ {
+    "project_name": "salem_trials",
+    "tone": "gothic, slow-burn horror, and visceral",
+    "additional_rules": "Strictly spoken dialogue. Use ellipses (...) for 3-second pauses. Minimum length: 600 words.",
+    "prompts": {
+        "expander": "Act as a historian. Provide a deep-dive into {subject} from the Salem Witch Trials. Include their family background, the specific accusations, the courtroom atmosphere, and their final moments. I need at least 400 words of raw historical data.",
+        "composer": "Using this research: {research_data}, write a 4-part haunting narrative script. \nAct 1: The Omens (The setting and first signs of trouble). \nAct 2: The Accusation (The moment of betrayal). \nAct 3: The Trial (The darkness of the courtroom). \nAct 4: The Silence (The aftermath/execution).\n\nWrite in a rhythmic, slow style. Be extremely descriptive. Describe the cold, the smell of damp wood, the sound of the noose. Use 700 words.",
+        "optimizer": "Review this script: {draft}. \n1. If it is under 600 words, expand the atmospheric descriptions of the environment.\n2. Add dramatic pauses (...) between every 2-3 sentences.\n3. Ensure the tone is {tone}.\n4. Ensure the total word count is between 600 and 800 words."
+    }
+}
+
+
